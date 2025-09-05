@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entreprise - Accueil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+<style>
+    body { 
+      margin: 0; 
+      padding: 0; 
+      font-family: Arial, sans-serif;
+      background-image: url(2.jpeg);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+
+    /* Navbar */
+    .navbar-custom { background-color:rgb(35, 35, 136); } /* Orange entreprise */
+    .navbar-brand { font-weight: bold; color: #fff ; }
+    .contact-info { font-size: 13px; color: #fff; display: block; }
+
+    /* Section description entreprise */
+    .hero {
+      background: url("tete.jpeg") center/cover no-repeat;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 { 
+    font-size: 2.5rem; 
+    font-weight: bold; 
+    color: beige;
+    }
+    .hero p {
+      font-size: 1.5em;
+      font-weight: bold;
+      font-style: italic;
+
+      color: rgb(235, 211, 211);
+    }
+
+    /* Services */
+    .service-section { padding: 80px 20px; text-align: center; }
+    .service {
+      background-size: cover;
+      background-position: center;
+      padding: 80px 20px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+    .service h3 { font-weight: bold; }
+    .btn-details { margin-top: 15px; }
+    /* Cible ton logo */
+  .logo {
+    width: 70px;          /* taille réduite, ajuste selon ton besoin */
+    height: 70px;         /* même valeur que width pour un cercle parfait */
+    border-radius: 50%;    /* rend l’image circulaire */
+    object-fit: cover;     /* évite la déformation */
+    border: 2px solid white; /* optionnel : un contour blanc */
+  }
+  h2 {
+    font-size: 2em;
+    font-weight: bold;
+  }
+    footer { background: #222; color: white; padding: 20px; text-align: center; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+  <!-- Barre de navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+    <div class="container-fluid">
+      <div>
+        <a class="navbar-brand" href="https://teams.live.com/l/message/19:uni01_yas7khv57qvcqtgf7din4pme5exef3wqbxvblg54pdxbwmav6ota@thread.v2/1756803599614?context=%7B%22contextType%22%3A%22chat%22%7D"><img src="romas.jpeg" alt="romas" class="logo"></a>
+        <!-- <span class="contact-info"><i class="bi bi-telephone"></i> +229 90 62 15 23</span> -->
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Nos Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="dev.html">Développement d'application</a></li>
+              <li><a class="dropdown-item" href="web.html">Conception de site web</a></li>
+              <li><a class="dropdown-item" href="refe.html">Référencement & Hébergement</a></li>
+              <li><a class="dropdown-item" href="maintenance.html">Maintenance informatique</a></li>
+              <li><a class="dropdown-item" href="vente.html">Vente de matériels informatiques</a></li>
+              <li><a class="dropdown-item" href="formation.html">Formation</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Description entreprise -->
+  <header class="hero">
+    <h1>Bienvenue à ROMAS Technologie</h1>
+    <p>
+
+      Le cabinet ROYAL-MAGNIFICAT SERVICE SARL (ROMAS) est une 
+      entreprise de gestion informatique qui assure la formation, 
+      la conception de site web et logiciels, la vente de matériels 
+      informatique et bureautique. Elle développe et propose des 
+      services adaptés aux besoins du marché local et international, 
+      allant de la conception de logiciels et d’applications à la 
+      mise en place d’infrastructures informatiques performantes. 
+      Avec une équipe jeune, dynamique et passionnée, ROMAS 
+      Technologie place l’innovation, la qualité et la satisfaction 
+      du client au cœur de sa mission.
+
+    </p>
+  </header>
+
+  <!--  Nos services -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Nos Services</h2>
+      <div class="row g-4">
+
+        <!-- Carte 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="yes.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover" alt="Développement d'application">
+            <div class="card-body">
+              <h4 class="card-title">Développement d'application</h4>
+              <p class="card-text">
+                Nous concevons des applications performantes 
+                et intuitives. Nos solutions répondent aux besoins 
+                de votre entreprise. Elles allient modernité, rapidité 
+                et efficacité.
+              </p>
+                <div class="mt-auto d-flex justify-content-end">
+                    <a href="dev.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="4.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover"  alt="Conception de site web">
+            <div class="card-body">
+              <h4 class="card-title">Conception de site web</h4>
+              <p class="card-text">Nous réalisons des sites web modernes et adaptés à tous supports. Nos designs allient esthétique et performance. Donnez une vitrine digitale à votre entreprise.</p>
+                <div class="mt-auto d-flex justify-content-end">
+                    <a href="web.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="1.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover" alt="Référencement">
+            <div class="card-body">
+              <h4 class="card-title">Référencement et hébergement</h4>
+              <p class="card-text">
+                Nous optimisons votre présence en ligne. 
+                Grâce à un hébergement sécurisé, 
+                votre entreprise gagne en visibilité. Un accompagnement 
+                complet vous est garanti.
+              </p>
+                <div class="mt-auto d-flex justify-content-end">
+                  <a href="refe.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ligne suivante -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="concept.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover" alt="Maintenance">
+            <div class="card-body">
+              <h4 class="card-title">Maintenance informatique</h4>
+              <p class="card-text">
+                Nous assurons la maintenance et 
+                la sécurité de vos systèmes. Nos 
+                experts garantissent une assistance 
+                continue. Vos infrastructures restent 
+                fiables et performantes.
+              </p>
+                <div class="mt-auto d-flex justify-content-end">
+                  <a href="maintenance.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="mt.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover" alt="Vente matériels">
+            <div class="card-body">
+              <h4 class="card-title">Vente matériels informatiques</h4>
+              <p class="card-text">
+                Nous proposons une large 
+                gamme de matériels de qualité. 
+                Nos produits sont adaptés aux besoins professionnels 
+                et personnels. 
+              </p><br>
+                <div class="mt-auto d-flex justify-content-end">
+                    <a href="vente.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="5.jpeg" class="card-img-top" width="350px" height="350px" object-fit="cover" alt="Formation">
+            <div class="card-body">
+              <h4 class="card-title">Formation</h4>
+              <p class="card-text">
+                Nous offrons des formations en 
+                informatique adaptées à tous niveaux. 
+                Nos programmes sont pratiques et évolutifs. 
+                Progressez efficacement avec nos experts.
+              </p><br>
+                <div class="mt-auto d-flex justify-content-end">
+                    <a href="formation.html" class="btn btn-warning">Détails</a>
+                </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
